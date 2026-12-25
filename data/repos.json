@@ -1,7 +1,7 @@
 {
  "login": "sahilmaddi",
  "public_repos": 16,
- "fetched_at": "2026-12-24T07:32:13Z",
+ "fetched_at": "2026-12-25T07:45:59Z",
  "pinned": [
   {
    "name": "quickbite-food-delivery",
@@ -90,6 +90,23 @@
  ],
  "recent": [
   {
+   "name": "sahilmaddi",
+   "description": "Config files for my GitHub profile.",
+   "url": "https://github.com/sahilmaddi/sahilmaddi",
+   "stars": 0,
+   "forks": 0,
+   "fork": false,
+   "pushed_at": "2026-12-24T07:32:15Z",
+   "language": {
+    "name": "Python",
+    "color": "#3572A5"
+   },
+   "topics": [
+    "config",
+    "github-config"
+   ]
+  },
+  {
    "name": "dailyciney",
    "description": "Worldwide theatrical release calendar with IMDb | Rotten Tomatoes ratings, reviews, lists and streaming picks. Spring Boot + React.",
    "url": "https://github.com/sahilmaddi/dailyciney",
@@ -102,23 +119,6 @@
     "color": "#b07219"
    },
    "topics": []
-  },
-  {
-   "name": "sahilmaddi",
-   "description": "Config files for my GitHub profile.",
-   "url": "https://github.com/sahilmaddi/sahilmaddi",
-   "stars": 0,
-   "forks": 0,
-   "fork": false,
-   "pushed_at": "2026-12-23T07:25:02Z",
-   "language": {
-    "name": "Python",
-    "color": "#3572A5"
-   },
-   "topics": [
-    "config",
-    "github-config"
-   ]
   },
   {
    "name": "ztr",
