@@ -1,7 +1,7 @@
 {
  "login": "sahilmaddi",
- "public_repos": 16,
- "fetched_at": "2027-01-01T08:35:13Z",
+ "public_repos": 17,
+ "fetched_at": "2027-01-02T07:55:22Z",
  "pinned": [
   {
    "name": "quickbite-food-delivery",
@@ -90,13 +90,27 @@
  ],
  "recent": [
   {
+   "name": "urvideoplayer",
+   "description": null,
+   "url": "https://github.com/sahilmaddi/urvideoplayer",
+   "stars": 0,
+   "forks": 0,
+   "fork": false,
+   "pushed_at": "2027-01-01T17:19:40Z",
+   "language": {
+    "name": "GLSL",
+    "color": "#5686a5"
+   },
+   "topics": []
+  },
+  {
    "name": "sahilmaddi",
    "description": "Config files for my GitHub profile.",
    "url": "https://github.com/sahilmaddi/sahilmaddi",
    "stars": 0,
    "forks": 0,
    "fork": false,
-   "pushed_at": "2026-12-31T08:04:56Z",
+   "pushed_at": "2027-01-01T08:35:14Z",
    "language": {
     "name": "Python",
     "color": "#3572A5"
